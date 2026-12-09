@@ -24,3 +24,4 @@ module.exports = {
   production
 };
 
+// menambahkan variabel product
