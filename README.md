@@ -14,3 +14,5 @@
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/94a802a8-04d1-49e9-8b68-811674fabd6f" />
 **delete komik id 4**
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/280d7bd1-b100-4507-8dd8-df54181cccd7" />
+deploy
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/430691f0-7b14-439d-8736-128241fed8d0" />
